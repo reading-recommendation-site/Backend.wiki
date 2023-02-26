@@ -1,1 +1,1 @@
-Welcome to the Backend wiki!
+프로젝트를 진행하면서 정한 여러가지 규칙과 설명에 관한 문서입니다.
